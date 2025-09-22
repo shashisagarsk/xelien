@@ -3,6 +3,7 @@ import "./globals.css";
 import Topbar from "./compenent/Topbar"
 import Navbar from "./compenent/Navbar";
 import Footer from "./compenent/Footer";
+import ClientProviders from "./compenent/ClientProviders";
 
 
 const geistSans = Geist({
@@ -28,10 +29,12 @@ export default function RootLayout({ children }) {
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
         
       >
-        <Topbar/>
-        <Navbar/>
-        {children}
-        <Footer/>
+        <ClientProviders>
+          <Topbar />
+          <Navbar />
+          {children}
+          <Footer />
+        </ClientProviders>
       </body>
     </html>
   );
