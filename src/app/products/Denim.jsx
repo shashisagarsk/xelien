@@ -326,14 +326,14 @@ const Denim = () => {
                   />
                   <div className="absolute top-4 left-4 right-4 flex justify-between">
                     {product.originalPrice > product.price && (
-                      <div className="bg-red-500 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                      <div className="bg-[#898989] text-white px-3 py-1 rounded-full text-sm font-semibold">
                         SALE
                       </div>
                     )}
                     <div className="flex space-x-2">
                       <button
                         onClick={() => toggleFavorite(product.id)}
-                        className={`p-2 rounded-full transition-all duration-300 ${isFav ? 'bg-red-500 text-white' : 'bg-white/80 text-slate-600 hover:bg-white' } cursor-pointer`}
+                        className={`p-2 rounded-full transition-all duration-300 ${isFav ? 'bg-[#898989] text-white' : 'bg-white/80 text-slate-600 hover:bg-white' } cursor-pointer`}
                         aria-pressed={isFav}
                         aria-label={isFav ? "Remove favorite" : "Add favorite"}
                       >
@@ -379,7 +379,7 @@ const Denim = () => {
                   <div className="flex space-x-2">
                     <button
                       onClick={() => addToCart(product)}
-                      className="flex-1 bg-indigo-600 text-white py-2 rounded-lg font-semibold hover:bg-indigo-700 transition-colors duration-300 flex items-center justify-center space-x-1 cursor-pointer"
+                      className="flex-1 bg-[#898989] text-black py-2 rounded-lg font-semibold hover:bg-[#DDDDDD] transition-colors duration-300 flex items-center justify-center space-x-1 cursor-pointer"
                       aria-label="Add to cart"
                     >
                       <ShoppingCart className="w-4 h-4" />
@@ -388,7 +388,7 @@ const Denim = () => {
 
                     <button
                       onClick={() => toggleWishlist(product)}
-                      className={`p-2 rounded-lg border transition-all duration-300 ${inWishlist ? 'border-red-500 text-red-500 bg-red-50' : 'border-slate-300 text-slate-600 hover:border-red-500 hover:text-red-500' } cursor-pointer`}
+                      className={`p-2 rounded-lg border transition-all duration-300 ${inWishlist ? 'border-[#898989] text-[#898989] bg-[#898989]' : 'border-slate-300 text-slate-600 hover:border-white hover:text-[#898989]' } cursor-pointer`}
                       aria-pressed={inWishlist}
                       aria-label={inWishlist ? "Remove from wishlist" : "Add to wishlist"}
                     >
@@ -490,7 +490,7 @@ const Denim = () => {
                         </div>
                         <button
                           onClick={() => removeFromCart(item.id)}
-                          className="text-red-500 hover:text-red-700 cursor-pointer"
+                          className="text-[#898989] hover:text-red-700 cursor-pointer"
                         >
                           <X className="w-4 h-4" />
                         </button>
@@ -563,7 +563,7 @@ const Denim = () => {
                           </button>
                           <button
                             onClick={() => removeFromWishlist(item.id)}
-                            className="text-xs text-red-500 hover:text-red-700 cursor-pointer"
+                            className="text-xs text-[#898989] hover:text-[#898989] cursor-pointer"
                           >
                             Remove
                           </button>

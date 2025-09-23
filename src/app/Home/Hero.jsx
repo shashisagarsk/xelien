@@ -16,12 +16,12 @@ const Hero = () => {
   }, []);
 
   const images = [
-    { id: 1, src: "https://owr.life/cdn/shop/files/ONE_WHO_RULES-5.jpg?v=1746943577" },
-    { id: 2, src: "https://picsum.photos/seed/img1/1920/1080" },
-    { id: 3, src: "https://picsum.photos/seed/img2/1920/1080" },
-    { id: 4, src: "https://picsum.photos/seed/img3/1920/1080" },
-    { id: 5, src: "https://picsum.photos/seed/img4/1920/1080" },
-    { id: 6, src: "https://picsum.photos/seed/img5/1920/1080" },
+    { id: 1, src: "/Hero.png" },
+    { id: 2, src: "/second.png" },
+    { id: 3, src: "/Denim.png" },
+    { id: 4, src: "/tracpant.png" },
+    { id: 5, src: "/vests.png" },
+    { id: 6, src: "/bag.png" },
   ];
 
   const handleClick = (id) => {
